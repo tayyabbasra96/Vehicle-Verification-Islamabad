@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Vehicle Verification Islamabad</string>
+
+    Admob test ad id's
+    <string name="app_id">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="admob_interstitial">ca-app-pub-3940256099942544/103317371211</string>
+    <string name="admob_native_id">ca-app-pub-3940256099942544/224769611011</string>
+    <string name="admob_app_open">ca-app-pub-3940256099942544/341983529411</string>
+
+    <!--    live ads-->
+
+    <!--                <string name="app_id">ca-app-pub-2327524705515990~7075711481</string>-->
+    <!--                <string name="admob_interstitial">ca-app-pub-2327524705515990/2836686752</string>-->
+    <!--                <string name="admob_native_id">ca-app-pub-2327524705515990/6584360070</string>-->
+    <!--                <string name="admob_app_open">ca-app-pub-2327524705515990/3041336315</string>-->
+
+
+    <string name="ad_attribution">Ad</string>
+    <string name="select_district">Select Reg. District</string>
+    <string name="description">Balochistan &amp; Mirpur AJK vehicles Verification System - <font color='#E00800'>Coming Soon</font></string>
+    <string name="disclaimerText">This Application is developed for users to get all helpful and important links, information and help at one place. This app is NOT an official app for any Administrative; neither this app is related to any Administrative department. This app is not associated or affiliated directly or indirectly to administrative body. The verification information presented in this application is taken directly from other public domain. App will not responsible if any wrong information provided. Also we do not own any content shown in this app. This application assumes no liability or responsibility for any errors or omissions in the content thus displayed and it does not reflect the genuineness of the vehicle or its documents or information. Author of this application are not any legal liability for anything that may be wrong with it. We are not taking any money or we are not responsible for any kind of transaction fail or success or any kind of payment related issue. This is completely FREE application, ENJOY. For any privacy or copyrights related issues please mail us at: h.akram7891@gmail.com</string>
+    <string name="now_you_can_track_your_application_to_get_information_please_click_below">Now you can track your application.\nTo get information please click below.</string>
+    <string name="track_description">In order to get the results, please enter current Application ID.\nYou may not get record if you enter invalid Application ID and Chassis Number.</string>
+    <string name="e_smart_card">E Smart Card</string>
+    <string name="vehicle_verification">Vehicle Verification</string>
+    <string name="gpo_courier_tracking">GPO Courier Tracking</string>
+    <string name="application_tracking">Application Tracking</string>
+    <string name="default_notification_channel_id">1234</string>
+    <string name="description_card">NOTE:- In order to download E-Smart card please take screenshot of the page.</string>
+    <string name="vehicle_reg_tax_calculator">Vehicle Reg. Tax Calculator</string>
+    <string name="motor_vehicle_taxes">Motor Vehicle Taxes</string>
+    <string name="vehicle_verification_from_cnic">Vehicle Verification from CNIC</string>
+    <string name="quick_pay">Quick Pay</string>
+    <string name="smart_card_status">Smart Card Status</string>
+    <string name="biometric_verification">Biometric Verification</string>
+    <string name="vehicle_detail">Vehicle Detail</string>
+    <string name="punjab">PUNJAB</string>
+    <string name="e_chalan">Safe City E-Challan</string>
+    <string name="application_id">Application ID</string>
+    <string name="vehicles_registration_ndetails_around_islamabad">Vehicles Registration\nDetails Around Islamabad</string>
+    <string name="share_this_app_now">Share this app now</string>
+    <string name="rate_this_app_now">Rate this app now</string>
+
+</resources>

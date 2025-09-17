@@ -1,0 +1,3 @@
+rootProject.name = "Vehicle Verification Islamabad"
+include(":app")
+ 

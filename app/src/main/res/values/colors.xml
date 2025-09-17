@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="purple_200">#005e11</color>
+    <color name="purple_500">#005e11</color>
+    <color name="purple_700">#005e11</color>
+    <color name="teal_200">#005e11</color>
+    <color name="teal_700">#005e11</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="light_grey">#b0b3b5</color>
+    <color name="dark_grey">#808080</color>
+    <color name="light_grey_bg">#e4e6eb</color>
+    <color name="red">#E00800</color>
+</resources>
