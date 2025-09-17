@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:background="@color/purple_500"
+    android:orientation="horizontal"
+    android:weightSum="10"
+    android:layout_height="70dp">
+    <ImageView
+        android:id="@+id/btnBack"
+        android:layout_width="20dp"
+        android:layout_gravity="center_vertical"
+        android:src="@drawable/back1"
+        android:layout_marginLeft="10dp"
+        android:layout_height="20dp"/>
+    <View
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_weight="0.4"/>
+    <TextView
+        android:id="@+id/txtToolbar"
+        android:layout_width="0dp"
+        android:layout_weight="8"
+        android:layout_gravity="center_vertical"
+        android:layout_height="wrap_content"
+        android:text="@string/app_name"
+        android:textSize="20dp"
+        android:textColor="@color/white"
+        android:textStyle="bold"/>
+    <ImageView
+        android:id="@+id/btnSettingsMenu"
+        android:layout_width="0dp"
+        android:layout_weight="1.5"
+        android:layout_gravity="center_vertical"
+        android:layout_height="30dp"
+        android:src="@drawable/menu"/>
+
+
+
+</LinearLayout>

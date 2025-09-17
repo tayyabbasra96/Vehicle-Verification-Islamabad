@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_weight="5"
+    android:id="@+id/mainLayout"
+    android:gravity="left"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Owner Name"
+        android:id="@+id/tvTittle"
+        android:textColor="@color/black"
+        android:textSize="9sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:text="MBK-17-1313"
+        android:id="@+id/tvValue"
+        android:textColor="@color/purple_200"
+        android:textSize="10sp"
+        android:textStyle="bold" />
+</LinearLayout>
+
+
